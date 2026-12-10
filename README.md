@@ -26,8 +26,12 @@ Operational BI dashboard focused on localization workflows, vendor performance, 
 
 ## 🎓 Education & Current Focus
 
-* **M.Sc. in AI & Innovation for Localization and Translation** *(In Progress)*
+* **M.Sc. in AI & Innovation for Localization and Translation** *(Translastars University)*
 * **Data Analysis Bootcamp Graduate** *(Liora Germany & Paris Panthéon-Sorbonne University)*
+* **Localization Manager** *(Translastars University)*
+* **Bachelor's Degree in Certified English-Spanish Translation** *(National University of Cordoba, Argentina)*
+* **Bachelor's Degree in English Language and Literature** *(National University of Cordoba, Argentina)*
+
 * Exploring AI-assisted localization workflows, automated quality evaluation and advanced analytics.
 
 ## 📫 Connect with Me

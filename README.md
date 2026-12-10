@@ -2,7 +2,7 @@
 
 **Localization Project Manager turned Data Analyst.**
 
-## 🛠️ Skills
+## Skills
 
 - Power BI
 - SQL
@@ -12,7 +12,7 @@
 - Looker Studio
 - Localization Analytics
 
-## 📊 Featured Projects
+## Featured Projects
 
 ### 🚲 Bicycle Traffic Analysis (Power BI)
 Exploratory and BI analysis of cycling habits in Paris, including weather impact, seasonality, and population density.
@@ -26,16 +26,16 @@ Monitoring of call center metrics, compliance rates, agent performance, and oper
 ### 🌍 Localization KPI Dashboard *(Coming Soon)*
 Dashboard focused on localization operations, vendor performance, quality metrics, productivity, turnaround times, and cost analysis.
 
-## 📚 Currently Learning
+## Currently Learning
 
 - Advanced Power BI
 - SQL for Analytics
 - Python for Data Analysis
 - AI & Innovation for Localization
 
-## 🤝 Connect with Me
+## Connect with Me
 
 - LinkedIn: [linkedin.com/in/rociobpinero](https://www.linkedin.com/in/rociobpinero/)
 - Email: rbpinero@gmail.com
 
-⭐ Feel free to explore my repositories and connect with me!
+Feel free to explore my repositories and connect with me!

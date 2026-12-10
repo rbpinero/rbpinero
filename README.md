@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hey there! I'm Rocío Piñero
 
-<!--
-**rbpinero/rbpinero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Localization Project Manager turned Data Analyst.**
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Power BI
+- SQL
+- Python
+- Excel
+- Tableau
+- Looker Studio
+- Localization Analytics
+
+## 📊 Featured Projects
+
+### 🚲 Bicycle Traffic Analysis (Power BI)
+Exploratory and BI analysis of cycling habits in Paris, including weather impact, seasonality, and population density.
+
+### 🚚 Delivery Performance Dashboard
+Analysis of logistics KPIs, delivery times, return rates, and operational performance by city and store.
+
+### 📞 Call Center Performance Analysis
+Monitoring of call center metrics, compliance rates, agent performance, and operational trends.
+
+### 🌍 Localization KPI Dashboard *(Coming Soon)*
+Dashboard focused on localization operations, vendor performance, quality metrics, productivity, turnaround times, and cost analysis.
+
+## 📚 Currently Learning
+
+- Advanced Power BI
+- SQL for Analytics
+- Python for Data Analysis
+- AI & Innovation for Localization
+
+## 🤝 Connect with Me
+
+- LinkedIn: [linkedin.com/in/rociobpinero](https://www.linkedin.com/in/rociobpinero/)
+- Email: rbpinero@gmail.com
+
+⭐ Feel free to explore my repositories and connect with me!

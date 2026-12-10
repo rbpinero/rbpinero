@@ -1,41 +1,38 @@
-# Hey there! I'm Rocío Piñero
+# Hey there! I'm Rocío Piñero 👋
 
-**Localization Project Manager turned Data Analyst.**
+**Data Analyst & Localization Specialist | Turning operational, linguistic and business data into actionable insights.**
 
-## Skills
+With over 10 years of experience in localization project management and linguistic quality assurance (LQA), I bridge domain expertise with technical data analytics—building ETL pipelines, relational data models and interactive dashboards in Python, SQL and Power BI.
 
-- Power BI
-- SQL
-- Python
-- Excel
-- Tableau
-- Looker Studio
-- Localization Analytics
+## 🛠️ Tech Stack & Skills
 
-## Featured Projects
+* **BI & Data Visualization:** Power BI (DAX, Power Query, Data Modeling), Looker Studio, Tableau, Excel
+* **Programming & Databases:** Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn), SQL
+* **Domain & Operations:** Localization Analytics, LQA Metrics (MQM), Vendor & Turnaround KPIs, ETL Workflows
 
-### 🚲 Bicycle Traffic Analysis (Power BI)
-Exploratory and BI analysis of cycling habits in Paris, including weather impact, seasonality, and population density.
+## 📊 Featured Projects
 
-### 🚚 Delivery Performance Dashboard
-Analysis of logistics KPIs, delivery times, return rates, and operational performance by city and store.
+### 🚲 [Cycling Traffic in Paris](https://github.com/rbpinero/paris-bike-traffic-analysis) *(Python & Power BI)*
+End-to-end data analytics project examining 910,000+ hourly cycling records in Paris. Features an ETL pipeline in Python, a 15+ table relational model in Power BI and custom DAX metrics analyzing seasonality, weather impact and urban flows.
 
-### 📞 Call Center Performance Analysis
-Monitoring of call center metrics, compliance rates, agent performance, and operational trends.
+### 🚚 [Delivery Performance Dashboard](https://github.com/tu-usuario/nombre-del-repo) *(Looker Studio)*
+Analysis of logistics KPIs, delivery lead times, return rates and operational performance across cities and stores.
+
+### 📞 [Call Center Performance Analysis](https://github.com/tu-usuario/nombre-del-repo) *(Power BI)*
+Monitoring of call center metrics, SLA compliance rates, agent performance and operational trends.
 
 ### 🌍 Localization KPI Dashboard *(Coming Soon)*
-Dashboard focused on localization operations, vendor performance, quality metrics, productivity, turnaround times, and cost analysis.
+Operational BI dashboard focused on localization workflows, vendor performance, linguistic quality metrics, turnaround times and cost efficiency.
 
-## Currently Learning
+## 🎓 Education & Current Focus
 
-- Advanced Power BI
-- SQL for Analytics
-- Python for Data Analysis
-- AI & Innovation for Localization
+* **M.Sc. in AI & Innovation for Localization and Translation** *(In Progress)*
+* **Data Analysis Bootcamp Graduate** *(Liora Germany & Paris Panthéon-Sorbonne University)*
+* Exploring AI-assisted localization workflows, automated quality evaluation and advanced analytics.
 
-## Connect with Me
+## 📫 Connect with Me
 
-- LinkedIn: [linkedin.com/in/rociobpinero](https://www.linkedin.com/in/rociobpinero/)
-- Email: rbpinero@gmail.com
+* **LinkedIn:** [linkedin.com/in/rociobpinero](https://www.linkedin.com/in/rociobpinero/)
+* **Email:** rbpinero@gmail.com
 
-Feel free to explore my repositories and connect with me!
+Feel free to explore my repositories and reach out!

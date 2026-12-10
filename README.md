@@ -15,10 +15,10 @@ With over 10 years of experience in localization project management and linguist
 ### 🚲 [Cycling Traffic in Paris](https://github.com/rbpinero/paris-bike-traffic-analysis) *(Python & Power BI)*
 End-to-end data analytics project examining 910,000+ hourly cycling records in Paris. Features an ETL pipeline in Python, a 15+ table relational model in Power BI and custom DAX metrics analyzing seasonality, weather impact and urban flows.
 
-### 🚚 [Delivery Performance Dashboard](https://github.com/tu-usuario/nombre-del-repo) *(Looker Studio)*
+### 🚚 [Delivery Performance Analysis](https://github.com/rbpinero/delivery_performance_analysis) *(Looker Studio)*
 Analysis of logistics KPIs, delivery lead times, return rates and operational performance across cities and stores.
 
-### 📞 [Call Center Performance Analysis](https://github.com/tu-usuario/nombre-del-repo) *(Power BI)*
+### 📞 [Call Center Performance Analysis](https://github.com/rbpinerocall-center-performance-analysis) *(Power BI)*
 Monitoring of call center metrics, SLA compliance rates, agent performance and operational trends.
 
 ### 🌍 Localization KPI Dashboard *(Coming Soon)*

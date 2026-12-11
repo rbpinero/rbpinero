@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F4C81,100:00B8A9&height=200&section=header&text=Rocío%20Piñero&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Localization%20Specialist&descAlignY=58&descSize=18" width="100%" alt="Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF595E,20:FF924C,40:FFCA3A,60:8AC926,80:1982C4,100:6A4C93&height=200&section=header&text=Rocío%20Piñero&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Localization%20Specialist&descAlignY=58&descSize=18" width="100%" alt="Banner"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00B8A9&center=true&vCenter=true&width=700&lines=Turning+operational%2C+linguistic+%26+business+data+into+insights;10%2B+years+in+localization+%26+LQA;ETL+pipelines+%7C+Data+models+%7C+Dashboards;Python+%C2%B7+SQL+%C2%B7+Power+BI)](https://git.io/typing-svg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=rbpinero&label=Profile%20views&color=00B8A9&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=rbpinero&label=Profile%20views&color=6A4C93&style=flat-square)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rociobpinero)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rbpinero@gmail.com)
 
@@ -124,6 +124,6 @@ I help teams deliver high-quality multilingual content by combining 10+ years of
 
 *Feel free to explore my repositories and reach out!* ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B8A9,100:0F4C81&height=100&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF595E,20:FF924C,40:FFCA3A,60:8AC926,80:1982C4,100:6A4C93&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>

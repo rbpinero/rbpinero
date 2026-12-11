@@ -16,15 +16,27 @@
 
 With **10+ years** in localization project management and linguistic quality assurance (LQA), I bridge domain expertise with technical data analytics, building **ETL pipelines, relational data models and interactive dashboards** in Python, SQL and Power BI.
 
-> *I speak both languages: the one of linguists and the one of data.*
+<div align="center">
+  <h3><em>I speak both languages: the one of linguists and the one of data.</em></h3>
+</div>
 
-**Languages:** Spanish (Native) · English (C2) · Italian (C1) · German (B1) · French (A2) 
+
 
 ### What makes me different?
 
 Most Data Analysts understand data. Most Localization Specialists understand language. **I bridge both worlds.**
 
 My background combines localization operations, linguistic quality management, business intelligence and data analytics to turn multilingual workflows into measurable business outcomes.
+
+### Languages
+
+![Spanish](https://img.shields.io/badge/Spanish-Native-6A4C93?style=flat-square)
+![English](https://img.shields.io/badge/English-C2-1982C4?style=flat-square)
+![Italian](https://img.shields.io/badge/Italian-C1-8AC926?style=flat-square)
+![German](https://img.shields.io/badge/German-B1-FF924C?style=flat-square)
+![French](https://img.shields.io/badge/French-A2-FF595E?style=flat-square)
+
+</div>
 
 ---
 
@@ -123,13 +135,12 @@ My background combines localization operations, linguistic quality management, b
 </table>
 
 ---
-
 ## GitHub Activity
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=rbpinero&show_icons=true&theme=default&hide_border=true&title_color=6A4C93&icon_color=1982C4&text_color=333333" alt="GitHub Stats"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rbpinero&layout=compact&theme=default&hide_border=true&title_color=6A4C93&text_color=333333" alt="Top Languages"/>
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=rbpinero&show_icons=true&theme=default&hide_border=true&title_color=6A4C93&icon_color=1982C4&text_color=333333" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rbpinero&layout=compact&theme=default&hide_border=true&title_color=6A4C93&text_color=333333" alt="Top Languages"/>
 
 </div>
 

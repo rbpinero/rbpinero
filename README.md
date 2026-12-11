@@ -102,7 +102,7 @@ I help teams deliver high-quality multilingual content by combining 10+ years of
 |---------|-------|-----------------|
 | 🚲 **[Cycling Traffic in Paris](https://github.com/rbpinero/paris-bike-traffic-analysis)** | `Python` `Power BI` `DAX` | 910,000+ hourly cycling records. Python ETL pipeline, 15+ table relational model and custom DAX metrics on seasonality, weather impact and urban flows. |
 | 🚚 **[Delivery Performance Analysis](https://github.com/rbpinero/delivery_performance_analysis)** | `Looker Studio` | Logistics KPIs, delivery lead times, return rates and operational performance across cities and stores. |
-| 📞 **[Call Center Performance Analysis](https://github.com/rbpinerocall-center-performance-analysis)** | `Power BI` | Call center metrics, SLA compliance, agent performance and operational trends. |
+| 📞 **[Call Center Performance Analysis](https://github.com/rbpinero/call-center-performance-analysis)** | `Power BI` | Call center metrics, SLA compliance, agent performance and operational trends. |
 | 🌐 **Localization KPI Dashboard** | `Power BI` `SQL` | 🚧 *Coming soon:* vendor performance, linguistic quality (MQM), turnaround times and cost efficiency. |
 
 ## 🎓 Education & Current Focus
